@@ -1,0 +1,14 @@
+{
+    "jobs": {
+        "base_url": "http://backend:8000/api/v1/vehicles/",
+        "login_url": "http://backend:8000/api/v1/login/access-token",
+        "jobs": [
+            {
+                "kode": "SRG-068","direction": "OUT"
+            }
+        ]
+    },
+    "main": {
+        "region_codes": ["SRG-068"]
+    }
+}
