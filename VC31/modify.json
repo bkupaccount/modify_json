@@ -4,7 +4,7 @@
         "login_url": "http://backend:8000/api/v1/login/access-token",
         "jobs": [
             {
-                "kode": "SRG-068","direction": "OUT"
+                "kode": "SRG-068","direction": "IN"
             }
         ]
     },
