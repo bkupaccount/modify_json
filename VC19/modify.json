@@ -1,0 +1,12 @@
+{
+    "jobs": {
+        "base_url": "http://backend:8000/api/v1/vehicles/",
+        "login_url": "http://backend:8000/api/v1/login/access-token",
+        "jobs": [
+                {"kode": "MG-JT-012", "direction": "IN"}
+        ]
+    },
+    "main": {
+        "region_codes": ["MG-JT-012"]
+    }
+}
