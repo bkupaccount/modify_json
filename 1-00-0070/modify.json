@@ -1,0 +1,13 @@
+{
+    "jobs": {
+        "base_url": "http://backend:8000/api/v1/vehicles/",
+        "login_url": "http://backend:8000/api/v1/login/access-token",
+        "jobs": [
+                {"kode": "1-00-0070_A", "direction": "IN"},
+                {"kode": "1-00-0070_B", "direction": "OUT"}
+        ]
+    },
+    "main": {
+        "region_codes": ["1-00-0070_A", "1-00-0070_B"]
+    }
+}
