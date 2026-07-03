@@ -3,10 +3,10 @@
         "base_url": "http://backend:8000/api/v1/vehicles/",
         "login_url": "http://backend:8000/api/v1/login/access-token",
         "jobs": [
-                {"kode": "1-00-0028_A", "direction": "IN",
-                "kode": "1-00-0028_B", "direction": "IN",
-                "kode": "1-00-0028_C", "direction": "IN",
-                "kode": "1-00-0028_D", "direction": "IN"}
+                {"kode": "1-00-0028_A", "direction": "IN"},
+                {"kode": "1-00-0028_B", "direction": "IN"},
+                {"kode": "1-00-0028_C", "direction": "IN"},
+                {"kode": "1-00-0028_D", "direction": "IN"}
         ]
     },
     "main": {
